@@ -199,4 +199,3 @@ All images live in `screenshots/` next to this file. Each was captured with the 
 | `07-case-intake.png` | Case note intake block, updated severity and severity rule |
 | `08-iocs-csv.png` | `iocs.csv` contents, line count and SHA-256 |
 
-Pending: VirusTotal IP result (`04b-virustotal-ip.png`) and the checks for `thebandalisty[.]com`.
