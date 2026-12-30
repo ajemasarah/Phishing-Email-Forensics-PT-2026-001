@@ -1,4 +1,4 @@
-# Phishing Triage Case Study: Fake Microsoft "Unusual Sign-in" Email (PT-2026-001)
+# Phishing Triage Case Study: Fake Microsoft "Unusual Sign-in" Email 
 
 ## Case Overview
 
