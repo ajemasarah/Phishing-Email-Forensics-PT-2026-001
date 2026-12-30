@@ -26,7 +26,7 @@
 | Medium | Suspicious or unsolicited, with a risky link or request, but no confirmed credential theft or payload |
 | Low | Spam or marketing with no malicious link, attachment or credential request |
 
-![Case intake and severity rule](screenshots/07-case-intake.png)
+![Case intake and severity rule](images/Screenshot_2026-12-23_02_31_04.png)
 
 ---
 
