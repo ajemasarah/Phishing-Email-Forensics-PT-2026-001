@@ -74,8 +74,6 @@ Neither sender domain is registered today, so no creation date or registrar is a
 
 ![WHOIS and DIG NXDOMAIN lookups](images/1798640777329.jpg)
 
-![Return-Path domain WHOIS and DMARC lookup](screenshots/03b-whois-uk-dmarc.png)
-
 ---
 
 ### 4. Sender IP Reputation (checked 22 Dec 2026 UTC)
@@ -147,8 +145,6 @@ Machine-readable copy: `03-report/iocs.csv` (10 indicators, SHA-256 `81e208ff3e3
 
 Informational only, **do not block**: `103[.]225[.]77[.]255` is the IP quoted in the lure text. It is fabricated content, not attacker infrastructure.
 
-![IOC file contents and hash](screenshots/08-iocs-csv.png)
-
 ---
 
 ## Recommended Defensive Actions (simulated)
@@ -184,20 +180,19 @@ Informational only, **do not block**: `103[.]225[.]77[.]255` is the IP quoted in
 
 ## Screenshot Index
 
-All images live in `screenshots/` next to this file. Each was captured with the Kali screenshot tool and shows a UTC timestamp. Kali names files with local time (UTC+3), so filenames run three hours ahead of the UTC times in the report.
+All images live in `images/` next to this file. Each was captured with the Kali screenshot tool and shows a UTC timestamp. Kali names files with local time (UTC+3), so filenames run three hours ahead of the UTC times in the report.
 
 | File | Shows |
 | :--- | :--- |
-| `01-evidence-hash.png` | `cp`, `sha256sum`, `chmod 444`, `date -u`, `ls -l` |
-| `02-email-headers.png` | From, Reply-To, Return-Path, Subject, Date, Message-ID and the SPF line |
-| `02b-auth-results-received.png` | Full Authentication-Results (SPF, DKIM, DMARC) and the Received hops |
-| `03-whois-dig-domains.png` | Verisign "No match" and `NXDOMAIN` for `access-accsecurity[.]com` |
-| `03b-whois-uk-dmarc.png` | Nominet "not registered", `NXDOMAIN` for `thcultarfdes[.]co[.]uk` and the `_dmarc` lookup |
-| `04-abuseipdb-lookup.png` | AbuseIPDB result for `89[.]144[.]44[.]2` (account name cropped out) |
-| `05-python-url-extraction.png` | MIME parts, no attachment, the single URL found |
-| `06-html-lure-analysis.png` | Tracking pixel line and the junk text inside the `<style>` block |
-| `06b-visible-body-text.png` | The message text the victim sees |
-| `06c-href-src-hidden-check.png` | The `href`/`src` list and the hidden-text check |
-| `07-case-intake.png` | Case note intake block, updated severity and severity rule |
-| `08-iocs-csv.png` | `iocs.csv` contents, line count and SHA-256 |
+| `01-evidence-hash.jpg` | `cp`, `sha256sum`, `chmod 444`, `date -u`, `ls -l` |
+| `02-email-headers.jpg` | From, Reply-To, Return-Path, Subject, Date, Message-ID and the SPF line |
+| `02b-auth-results-received.jpg` | Full Authentication-Results (SPF, DKIM, DMARC) and the Received hops |
+| `03-whois-dig-domains.jpg` | Verisign "No match" and `NXDOMAIN` for `access-accsecurity[.]com` |
+| `04-abuseipdb-lookup.jpg` | AbuseIPDB result for `89[.]144[.]44[.]2` (account name cropped out) |
+| `05-python-url-extraction.jpg` | MIME parts, no attachment, the single URL found |
+| `06-html-lure-analysis.jpg` | Tracking pixel line and the junk text inside the `<style>` block |
+| `06b-visible-body-text.jpg` | The message text the victim sees |
+| `06c-href-src-hidden-check.jpg` | The `href`/`src` list and the hidden-text check |
+| `07-case-intake.jpg` | Case note intake block, updated severity and severity rule |
+| `08-iocs-csv.jpg` | `iocs.csv` contents, line count and SHA-256 |
 
