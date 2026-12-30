@@ -56,7 +56,7 @@ Authentication results (recorded by Exchange Online Protection):
 | DKIM | `none` (message not signed) | No signature to verify |
 | DMARC | `permerror`, `action=none` (header.from `access-accsecurity[.]com`) | The policy evaluation errored, and no enforcement action was applied |
 
-![Email headers and authentication results](screenshots/02-email-headers.png)
+![Email headers and authentication results](images/1798640488161.jpg)
 
 ![Full authentication results and Received chain](screenshots/02b-auth-results-received.png)
 
