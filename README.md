@@ -58,7 +58,7 @@ Authentication results (recorded by Exchange Online Protection):
 
 ![Email headers and authentication results](images/1798640488161.jpg)
 
-![Full authentication results and Received chain](screenshots/02b-auth-results-received.png)
+![Full authentication results and Received chain](images/1798640615791.jpg)
 
 ---
 
