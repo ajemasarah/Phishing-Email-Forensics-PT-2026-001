@@ -72,7 +72,7 @@ Authentication results (recorded by Exchange Online Protection):
 
 Neither sender domain is registered today, so no creation date or registrar is available. It cannot be determined whether they expired, were deleted or were taken down since the 2023 send date. This is consistent with throwaway infrastructure. Blocking dead domains stops little now, so retro-hunting and keeping the indicators matter more.
 
-![WHOIS and DIG NXDOMAIN lookups](screenshots/03-whois-dig-domains.png)
+![WHOIS and DIG NXDOMAIN lookups](images/1798640777329.jpg)
 
 ![Return-Path domain WHOIS and DMARC lookup](screenshots/03b-whois-uk-dmarc.png)
 
