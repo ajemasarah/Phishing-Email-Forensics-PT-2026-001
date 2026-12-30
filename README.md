@@ -35,7 +35,7 @@
 ### 1. Evidence Preservation & Integrity
 The raw sample was copied into `01-evidence/`, hashed with SHA-256, locked read-only (`chmod 444`) and timestamped in UTC. The hash was saved to `sample.eml.sha256`.
 
-![Evidence hashing and permissions](1798639320701.jpg
+![Evidence hashing and permissions](images/1798639320701.jpg
 )
 
 ---
