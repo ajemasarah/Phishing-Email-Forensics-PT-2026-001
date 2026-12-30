@@ -114,11 +114,11 @@ The regex does not match `mailto:` links, so those were found by reviewing the `
 * **Filter evasion noise:** random words (e.g. `nergie b326`, `tweeting pbt85voo_pm`) placed inside a `<style>` block (line 57), so they are never shown to the reader but are read by spam filters.
 * **Not hidden text:** the `color: #fff` match is the white label on the blue button.
 
-![HTML lure and tracking pixel inspection](screenshots/06-html-lure-analysis.png)
+![HTML lure and tracking pixel inspection](images/1798640931445.jpg)
 
 ![Visible message text](images/1798640875591.jpg)
 
-![Links, tracking pixel and hidden-text check](screenshots/06c-href-src-hidden-check.png)
+![Links, tracking pixel and hidden-text check](images/1798640989464.jpg)
 
 ---
 
