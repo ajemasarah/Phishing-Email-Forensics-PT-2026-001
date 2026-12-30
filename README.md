@@ -86,7 +86,7 @@ Neither sender domain is registered today, so no creation date or registrar is a
 * **AbuseIPDB:** confidence score 0%, 1 report from 1 reporter, dated 2026-09-06 (honeypot port scan; categories DDoS attack, port scan)
 * **Interpretation:** that report is unrelated to phishing and was filed three years after this email was sent. A 0% score today does not clear a shared hosting IP and does not show what it did in 2023. The verdict does not rely on IP reputation.
 
-![AbuseIPDB lookup for 89.144.44.2](screenshots/04-abuseipdb-lookup.png)
+![AbuseIPDB lookup for 89.144.44.2](images/1798639810452.jpg)
 
 <!-- TODO: add VirusTotal IP result and screenshot -->
 
