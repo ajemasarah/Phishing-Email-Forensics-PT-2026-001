@@ -116,7 +116,7 @@ The regex does not match `mailto:` links, so those were found by reviewing the `
 
 ![HTML lure and tracking pixel inspection](screenshots/06-html-lure-analysis.png)
 
-![Visible message text](screenshots/06b-visible-body-text.png)
+![Visible message text](images/1798640875591.jpg)
 
 ![Links, tracking pixel and hidden-text check](screenshots/06c-href-src-hidden-check.png)
 
