@@ -100,7 +100,8 @@ Python's `email` library showed one body part (`text/html`) and **no attachment*
 
 The regex does not match `mailto:` links, so those were found by reviewing the `href` and `src` attributes of the HTML (section 6).
 
-![Python MIME parsing and URL extraction](screenshots/05-python-url-extraction.png)
+![Python MIME parsing and URL extraction](images/1798639752265.jpg
+)
 
 ---
 
